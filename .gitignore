@@ -29,3 +29,7 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+
+documents/private.key
+documents/secure-app.p12
